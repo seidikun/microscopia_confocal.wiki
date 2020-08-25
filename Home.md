@@ -1,4 +1,4 @@
-Welcome to the microscopia_confocal wiki!
+Bem-vindo/a à wiki do repositório microscopia_confocal!
 
 A Microscopia confocal é uma técnica imagiológica desenvolvida primariamente por Marvin Minsky, em 1955. Apesar do funcionamento do Microscópio Confocal ser semelhante ao do Microscópio de fluorescência, o primeiro é utilizado para aumentar o contraste da imagem microscópica e construir imagens tridimensionais através da utilização de um orifício de abertura, pinhole, que permite uma grande definição de imagem em amostras mais espessas que o plano focal.
 
