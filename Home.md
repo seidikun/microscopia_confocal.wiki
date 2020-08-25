@@ -12,7 +12,7 @@ O programa microscopia_confocal.py recebe como parâmetros as seguintes variáve
 - rótulo para a célula em estudo, na variável **tipo_celula**
 - a resolução é escolhida em termos de pixels, variando de 32x1 até 6144x6144, através das variáveis **resolucaoX** e **resolucaoY**
 - valor de ajuste de resolução da profundidade de imagem, através da variável **resolucaoZ**
-- taxa de aquisição em frames por segundo **frame_taxa_aquisicao **
+- taxa de aquisição em frames por segundo **frame_taxa_aquisicao**
 - valor contínuo de zoom entre 0.5x e 40x, na variável **zoom**
 - valor de abertura confocal, na variável abertura
 - valor em graus de 0 a 360 do angulo de rotação do scanner com passo de 0.1 grau, na variável **rotacao**
